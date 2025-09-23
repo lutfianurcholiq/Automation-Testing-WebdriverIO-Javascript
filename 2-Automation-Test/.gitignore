@@ -1,0 +1,8 @@
+# file automation
+/node_modules
+package-lock.json
+/allure-report
+/allure-results
+
+# ENV
+.env
